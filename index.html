@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Girl, No.</title>
+  <style>
+    :root {
+      --accent: #8ACE00;
+      --accent-light: #d0f959;
+      --accent-dark: #5a8a00;
+      --bg-dark: #0a0a10;
+      --panel: rgba(255, 255, 255, 0.08);
+      --text: #f6f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, rgba(138, 206, 0, 0.28), transparent 30%),
+                  radial-gradient(circle at bottom right, rgba(138, 206, 0, 0.16), transparent 25%),
+                  linear-gradient(135deg, var(--bg-dark) 0%, #121314 40%, #081408 70%, #07180c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+      padding: 2.5rem;
+      border-radius: 32px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 6vw, 4.5rem);
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    p {
+      margin: 1.35rem 0 2rem;
+      color: rgba(246, 246, 248, 0.88);
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+
+    .glow-text {
+      color: var(--accent-light);
+      text-shadow:
+        0 0 18px rgba(138, 206, 0, 0.35),
+        0 0 50px rgba(138, 206, 0, 0.18);
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 1.4rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff44ff, #6a30ff);
+      color: #fff;
+      box-shadow: 0 0 22px rgba(255, 68, 255, 0.28), 0 0 50px rgba(106, 48, 255, 0.18);
+    }
+
+    .btn-secondary {
+      background: linear-gradient(135deg, #2ef5ff, #2d68ff);
+      color: #06102a;
+      box-shadow: 0 0 22px rgba(46, 245, 255, 0.28), 0 0 48px rgba(45, 104, 255, 0.16);
+    }
+
+    .btn-tertiary {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(138, 206, 0, 0.55);
+      color: #f8ffbd;
+      box-shadow: 0 0 18px rgba(138, 206, 0, 0.22);
+    }
+
+    @media (max-width: 540px) {
+      .buttons {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="eyebrow">Mari Kita...</div>
+    <h1>Belajar <span class="accent">Bersama</span> <span class="glow-text">Sama!</span></h1>
+    <p>Sekarang... belajar juga bisa digital lho, Jadi tidak ada lagi alasan untuk tidak menempa <strong>ilmu!</strong>  Dimana Ada Kemauan, Disana Akan Ada Jalan!</p>
+    <div class="buttons">
+      <a href="learning.html" class="btn btn-primary">Belajar</a>
+      <a href="Bukuonlinepageoptions.html" class="btn btn-secondary">Buku Online</a>
+      <a href="Lainnya.html" class="btn btn-tertiary">Lainnya...</a>
+    </div>
+  </div>
+</body>
+</html> 

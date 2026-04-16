@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lainnya - Eksplanasi</title>
+  <style>
+    :root {
+      --accent: #8ACE00;
+      --accent-light: #d0f959;
+      --accent-dark: #5a8a00;
+      --bg-dark: #0a0a10;
+      --panel: rgba(255, 255, 255, 0.08);
+      --text: #f6f6f8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top left, rgba(138, 206, 0, 0.28), transparent 30%),
+                  radial-gradient(circle at bottom right, rgba(138, 206, 0, 0.16), transparent 25%),
+                  linear-gradient(135deg, var(--bg-dark) 0%, #121314 40%, #081408 70%, #07180c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+      padding: 2.5rem;
+      border-radius: 32px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+    }
+
+    .eyebrow {
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.65);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    .glow-text {
+      color: var(--accent-light);
+      text-shadow:
+        0 0 18px rgba(138, 206, 0, 0.35),
+        0 0 50px rgba(138, 206, 0, 0.18);
+    }
+
+    .content {
+      margin: 2rem 0;
+      text-align: left;
+    }
+
+    p {
+      margin: 1rem 0;
+      color: rgba(246, 246, 248, 0.88);
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    .highlight {
+      color: var(--accent-light);
+      font-weight: 600;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 1.4rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 2rem;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.05);
+    }
+
+    .back-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(138, 206, 0, 0.55);
+      color: #f8ffbd;
+      box-shadow: 0 0 18px rgba(138, 206, 0, 0.22);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="eyebrow">Informasi Tambahan</div>
+    <h1><span class="accent">About</span> <span class="glow-text">Web</span></h1>
+    
+    <div class="content">
+      <p>Selamat datang di platform pembelajaran digital kami! Kami sudah menciptakan ruang bagi generasi muda Indonesia untuk belajar dengan cara yang lebih modern dan <span class="highlight">interaktif</span>.</p>
+
+      <p>Visi kami adalah memberikan akses pendidikan berkualitas kepada semua orang, tanpa terikat oleh batasan geografis atau ekonomi. Dalam era digital ini, kami percaya bahwa <span class="highlight">teknologi</span> harus menjadi jembatan menuju masa depan yang lebih cerah.</p>
+
+      <p>Website ini dirancang khusus untuk memudahkan proses belajar mengajar. Dengan fitur buku online, materi pembelajaran yang interaktif, dan antarmuka yang user-friendly, kami harap Anda dapat belajar dengan nyaman.</p>
+
+      <p>Kami terus berinovasi dan mengembangkan fitur-fitur baru untuk memberikan pengalaman belajar terbaik. Jangan ragu untuk memberikan masukan dan saran kepada kami agar kami terus berkembang.</p>
+
+      <p>Terima kasih telah mengunjungi komunitas pembelajaran ini. Bersama-sama, kita ciptakan masa depan yang lebih baik melalui <span class="highlight">pendidikan</span>!</p>
+    </div>
+
+    <a href="index.html" class="btn back-btn">Kembali ke Beranda</a>
+  </div>
+</body>
+</html>
